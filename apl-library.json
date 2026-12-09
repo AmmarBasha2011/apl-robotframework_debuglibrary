@@ -1,20 +1,20 @@
 {
-  "name": "robotframework_debuglibrary",
-  "package": "robotframework-debuglibrary",
-  "version": "1.0.0",
-  "title": "مكتبة robotframework_debuglibrary — مكتبة DebugLibrary للغة APL للغة APL",
-  "description": "مكتبة DebugLibrary للغة APL. كلمات عربية للغة APL تلف حزمة DebugLibrary.",
-  "entry": "robotframework_debuglibrary_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "robotframework-debuglibrary"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "robotframework_debuglibrary"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-robotframework_debuglibrary"
+ "name": "robotframework_debuglibrary",
+ "package": "robotframework-debuglibrary",
+ "version": "1.0.0",
+ "title": "مكتبة robotframework_debuglibrary للغة APL",
+ "description": "مكتبة DebugLibrary للغة APL. كلمات عربية للغة APL تلف حزمة DebugLibrary.",
+ "entry": "robotframework_debuglibrary_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "robotframework-debuglibrary"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "robotframework_debuglibrary"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-robotframework_debuglibrary"
 }
