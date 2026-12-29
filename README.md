@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة robotframework_debuglibrary للغة APL
 
 مكتبة DebugLibrary للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `DebugLibrary`.
